@@ -34,6 +34,7 @@ ${links.map((link) => `    <li><a href="${link}">${link}</a></li>`).join("\n")}
   &lt;a href=&quot;/500&lt;/a&gt;
   <a href='#a'>#a</a>
   <a href='%23b'>#b</a>
+  <a href="/price/100%">100%</a>
 </body>
 </html>`;
 });
